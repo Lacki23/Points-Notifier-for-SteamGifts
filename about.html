@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Points Notifier for SteamGifts</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body class="about">
+    <h1 data-i18n="about.title">About the plugin</h1>
+    <p class="about-desc" data-i18n="about.description">
+      Notifies you when your SteamGifts points reach the amount you set.
+    </p>
+
+    <p class="about-version">
+      <span data-i18n="about.version">Version</span>: <strong id="aboutVersion"></strong>
+    </p>
+
+    <fieldset>
+      <legend data-i18n="about.source">Code</legend>
+      <p class="multiline" data-i18n="about.sourceText">
+        Point logic: ge-ku
+        Browser plugin: Lacki23
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend data-i18n="about.license">License</legend>
+      <p data-i18n="about.licenseText">
+        GNU GPL v2.0, the license of the original project.
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend data-i18n="about.translators">Translators</legend>
+      <ul id="translatorsList" class="translators"></ul>
+      <p class="hint" data-i18n="about.translatorsHint">
+        Translators are credited per language in locales/&lt;code&gt;.js.
+      </p>
+    </fieldset>
+
+    <div class="actions">
+      <button id="btnClose" data-i18n="about.close">Close</button>
+    </div>
+
+    <script src="locales/en.js"></script>
+    <script src="locales/uk.js"></script>
+    <script src="i18n.js"></script>
+    <script src="about.js"></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Points Notifier for SteamGifts</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <h1 data-i18n="app.name">Points Notifier for SteamGifts</h1>
+
+    <fieldset>
+      <legend data-i18n="options.notificationLegend">Notification</legend>
+      <label class="row">
+        <input id="chkNotifyLimit" type="checkbox" />
+        <span data-i18n="options.notifyBefore">Send a notification when I have</span>
+        <input
+          id="notifyLimitAmount"
+          type="number"
+          size="3"
+          min="0"
+          max="400"
+          style="width: 5em"
+        />
+        <span data-i18n="options.notifyAfter">points or more</span>
+      </label>
+      <p class="hint" data-i18n="options.notifyHint">
+        Checked every 30 minutes in the background, and immediately when a
+        SteamGifts page updates your balance. You must be signed in to
+        SteamGifts.com for the check to work.
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend data-i18n="options.languageLegend">Language</legend>
+      <label class="row">
+        <select id="languageSelect">
+          <option value="auto" data-i18n="options.languageAuto">Browser default</option>
+        </select>
+        <span id="languageResolved" class="hint"></span>
+      </label>
+      <p class="hint" data-i18n="options.languageHint">
+        Applies to this page, the toolbar popup and notifications. Settings and
+        the saved language are shared between browsers when sync is on.
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend data-i18n="options.statusLegend">Status</legend>
+      <p id="statusText" class="status">Loading...</p>
+      <button
+        id="btnSignIn"
+        class="secondary status-action"
+        data-i18n="common.signIn"
+        hidden
+      >
+        Sign in
+      </button>
+    </fieldset>
+
+    <div class="actions">
+      <button id="btnSave" data-i18n="options.save">Save</button>
+      <button id="btnCheckNow" class="secondary" data-i18n="options.checkNow">
+        Check now
+      </button>
+      <button id="btnAbout" class="secondary" data-i18n="options.about">
+        About
+      </button>
+    </div>
+
+    <script src="locales/en.js"></script>
+    <script src="locales/uk.js"></script>
+    <script src="i18n.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

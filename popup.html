@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Points Notifier for SteamGifts</title>
+    <link rel="stylesheet" href="shared.css" />
+  </head>
+  <body>
+    <h1 data-i18n="popup.title">Points Notifier</h1>
+
+    <fieldset>
+      <legend data-i18n="popup.balanceLegend">Balance</legend>
+      <p id="statusText" class="status" data-i18n="popup.loading">Loading...</p>
+      <button
+        id="btnSignIn"
+        class="secondary status-action"
+        data-i18n="common.signIn"
+        hidden
+      >
+        Sign in
+      </button>
+    </fieldset>
+
+    <div class="actions">
+      <button id="btnCheckNow" data-i18n="popup.checkNow">Check now</button>
+      <button id="btnSettings" class="secondary" data-i18n="popup.settings">
+        Settings
+      </button>
+      <button id="btnAbout" class="secondary" data-i18n="popup.about">
+        About
+      </button>
+    </div>
+
+    <script src="locales/en.js"></script>
+    <script src="locales/uk.js"></script>
+    <script src="i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
